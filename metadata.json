@@ -1,0 +1,6 @@
+{
+  "name": "RIEFX",
+  "description": "RIEFX — Premium creative editing resources platform featuring 100+ Tamil fonts, 100+ English fonts, live font previewer, video & photo editing app guides, 4K wallpapers, and visual overlays.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

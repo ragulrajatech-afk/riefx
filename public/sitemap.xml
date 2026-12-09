@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://riefx.example/</loc><priority>1.0</priority></url>
+  <url><loc>https://riefx.example/#/tamil-fonts</loc><priority>0.9</priority></url>
+  <url><loc>https://riefx.example/#/english-fonts</loc><priority>0.9</priority></url>
+  <url><loc>https://riefx.example/#/font-preview</loc><priority>0.9</priority></url>
+  <url><loc>https://riefx.example/#/video-apps</loc><priority>0.9</priority></url>
+  <url><loc>https://riefx.example/#/photo-apps</loc><priority>0.9</priority></url>
+  <url><loc>https://riefx.example/#/wallpapers</loc><priority>0.8</priority></url>
+  <url><loc>https://riefx.example/#/resources</loc><priority>0.8</priority></url>
+  <url><loc>https://riefx.example/#/about</loc><priority>0.6</priority></url>
+  <url><loc>https://riefx.example/#/contact</loc><priority>0.6</priority></url>
+  <url><loc>https://riefx.example/#/privacy-policy</loc><priority>0.5</priority></url>
+  <url><loc>https://riefx.example/#/disclaimer</loc><priority>0.5</priority></url>
+  <url><loc>https://riefx.example/#/terms</loc><priority>0.5</priority></url>
+  <url><loc>https://riefx.example/#/copyright-policy</loc><priority>0.5</priority></url>
+  <url><loc>https://riefx.example/#/cookie-policy</loc><priority>0.5</priority></url>
+  <url><loc>https://riefx.example/#/advertisement-disclosure</loc><priority>0.5</priority></url>
+</urlset>
