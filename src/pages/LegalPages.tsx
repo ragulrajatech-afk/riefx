@@ -53,8 +53,8 @@ const LEGAL_CONTENT: Record<
         body: 'Clicking external links—including our official RIEFX Telegram channel (https://t.me/riefxxz), Instagram, Google Drive resource folders, or official software developer websites—directs you to third-party platforms governed by their own privacy policies.',
       },
       {
-        heading: 'Google AdSense & Future Advertising',
-        body: 'RIEFX includes labeled advertisement placeholders in anticipation of future Google AdSense integration. Advertising scripts and personalized ad cookies are not active until a valid publisher account is approved and proper user consent notices are displayed.',
+        heading: 'Google AdSense & Advertising',
+        body: 'RIEFX displays clearly labeled advertisements served via Google AdSense (publisher ID ca-pub-1582207944576624). Google and third-party vendors may use cookies to serve relevant ads based on visits to this or other websites. You can manage personalized advertising settings via Google Ads Settings.',
       },
     ],
   },
@@ -118,7 +118,7 @@ const LEGAL_CONTENT: Record<
       },
       {
         heading: 'Advertising Cookies',
-        body: 'When Google AdSense is enabled in the future with an approved publisher ID, third-party vendors including Google may use cookies to serve ads based on prior visits. Users will be able to manage consent preferences directly.',
+        body: 'Google AdSense (ca-pub-1582207944576624) uses cookies to deliver and measure advertisements across compliant placements. Visitors may opt out of personalized advertising at any time through Google Ad Settings or browser privacy controls.',
       },
     ],
   },
@@ -128,11 +128,11 @@ const LEGAL_CONTENT: Record<
     sections: [
       {
         heading: 'Transparent Ad Placement',
-        body: 'To keep RIEFX free for creators, our layout reserves responsive advertisement containers in compliant positions (below the header, below the hero, between content sections, inside educational articles, desktop sidebars, mobile adaptive banners, and above the footer).',
+        body: 'To keep RIEFX free for creators, our layout integrates responsive Google AdSense (ca-pub-1582207944576624) placements below the header, below the hero, between content sections, inside educational articles, in desktop sidebars, on mobile views, and above the footer.',
       },
       {
         heading: 'User Safety & AdSense Compliance',
-        body: 'Every advertisement space is clearly labeled "Advertisement" and separated from download buttons and countdown controls. RIEFX never places ads inside popups, never disguises ads as download buttons, and never fabricates ad impressions or publisher IDs.',
+        body: 'Every advertisement space is clearly labeled "Advertisement" and kept separate from download buttons and countdown controls. RIEFX never places ads inside popups, never disguises ads as download buttons, and never obscures countdown timers.',
       },
     ],
   },

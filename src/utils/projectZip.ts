@@ -16,6 +16,8 @@ function buildStaticPageShell(title: string, description: string, bodyHtml: stri
   <meta property="og:title" content="${title} | RIEFX" />
   <meta property="og:description" content="${description}" />
   <meta property="og:type" content="website" />
+  <meta name="google-adsense-account" content="ca-pub-1582207944576624" />
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1582207944576624" crossorigin="anonymous"></script>
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
@@ -258,14 +260,15 @@ function startCountdownFlow(appName) {
     ['about.html', 'About Us', '<p>RIEFX curates legally distributable Tamil &amp; English fonts, verified editing app information, 4K wallpapers, and visual overlays for editors worldwide.</p>'],
     ['contact.html', 'Contact Us', `<p>Reach the RIEFX team via Telegram (<a href="${RIEFX_TELEGRAM_URL}">${RIEFX_TELEGRAM_URL}</a>) or Instagram (<a href="${RIEFX_INSTAGRAM_URL}">@ri_efx_____</a>).</p>`],
     ['copyright-policy.html', 'Copyright Policy', '<p>All fonts listed in our Tamil and English catalogs are distributed under verified open-source licenses (SIL OFL 1.1 / Apache 2.0). Copyright holders may contact us for immediate attribution updates or removal.</p>'],
-    ['cookie-policy.html', 'Cookie Policy', '<p>RIEFX uses minimal functional browser storage and prepares clear cookie consent notices prior to enabling any third-party advertising partners.</p>'],
-    ['advertisement-disclosure.html', 'Advertisement Disclosure', '<p>Advertisement slots on RIEFX are clearly labeled and separated from download controls. Google AdSense scripts will only be activated after valid publisher approval.</p>'],
+    ['cookie-policy.html', 'Cookie Policy', '<p>RIEFX uses minimal functional browser storage alongside Google AdSense (ca-pub-1582207944576624) advertising cookies where permitted by visitor settings.</p>'],
+    ['advertisement-disclosure.html', 'Advertisement Disclosure', '<p>Advertisement slots on RIEFX use Google AdSense (ca-pub-1582207944576624), are clearly labeled, and remain strictly separated from download and countdown buttons.</p>'],
   ];
 
   for (const [file, pageTitle, content] of legalPages) {
     root.file(file, buildStaticPageShell(pageTitle, `${pageTitle} for RIEFX editing resources platform.`, `<h1>${pageTitle}</h1><div class="card" style="margin-top:20px;">${content}</div>`));
   }
 
+  root.file('ads.txt', `google.com, pub-1582207944576624, DIRECT, f08c47fec0942fa0\n`);
   root.file(
     'sitemap.xml',
     `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n  <url><loc>https://riefx.example/index.html</loc></url>\n  <url><loc>https://riefx.example/tamil-fonts.html</loc></url>\n  <url><loc>https://riefx.example/english-fonts.html</loc></url>\n  <url><loc>https://riefx.example/video-apps.html</loc></url>\n  <url><loc>https://riefx.example/photo-apps.html</loc></url>\n  <url><loc>https://riefx.example/wallpapers.html</loc></url>\n  <url><loc>https://riefx.example/resources.html</loc></url>\n</urlset>`
